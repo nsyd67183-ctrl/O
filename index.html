@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>التوحيد – الصف الثاني الثانوي الأزهري | الفرق الإسلامية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: #eceae6;
+      color: #222;
+      direction: rtl;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 12px auto;
+      padding: 10mm 12mm;
+      background: #ffffff;
+      border: 2px solid #5c0a14;
+      border-radius: 6px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      page-break-after: always;
+      position: relative;
+    }
+
+    .page:last-child {
+      page-break-after: auto;
+    }
+
+    .header {
+      background: #5c0a14;
+      color: #ffffff;
+      border-radius: 10px;
+      padding: 8px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      border: 2px solid #3d060d;
+    }
+
+    .header .badge {
+      background: #2b0308;
+      border: 1.5px solid #d4af37;
+      padding: 3px 12px;
+      border-radius: 20px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .header h1 {
+      font-size: 16.5px;
+      font-weight: 800;
+      letter-spacing: 0.2px;
+    }
+
+    .content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .section-banner {
+      background: #5c0a14;
+      color: #fff;
+      padding: 5px 14px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 700;
+      display: inline-block;
+      margin-bottom: 4px;
+      border-right: 5px solid #d4af37;
+    }
+
+    .card {
+      background: #faf8f5;
+      border: 1.5px solid #c9b9a6;
+      border-radius: 8px;
+      padding: 9px 12px;
+      page-break-inside: avoid;
+    }
+
+    .card-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: #5c0a14;
+      border-bottom: 1.5px dashed #d6c5b3;
+      padding-bottom: 3px;
+      margin-bottom: 6px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+      page-break-inside: avoid;
+    }
+
+    ul, ol {
+      padding-right: 18px;
+      font-size: 11.8px;
+      line-height: 1.6;
+    }
+
+    li {
+      margin-bottom: 3px;
+    }
+
+    p {
+      font-size: 11.8px;
+      line-height: 1.6;
+    }
+
+    .term {
+      color: #5c0a14;
+      font-weight: 700;
+    }
+
+    .name {
+      color: #1b4f72;
+      font-weight: 700;
+    }
+
+    .reason-badge {
+      background: #5c0a14;
+      color: #fff;
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 4px;
+      margin-left: 3px;
+      display: inline-block;
+    }
+
+    .date-badge {
+      background: #e8e0d5;
+      color: #3d060d;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 4px;
+      border: 1px solid #c9b9a6;
+    }
+
+    .quote-box {
+      background: #fff;
+      border-right: 4px solid #5c0a14;
+      padding: 7px 10px;
+      border-radius: 4px;
+      font-size: 11.3px;
+      line-height: 1.6;
+      margin-top: 4px;
+    }
+
+    .quiz-box {
+      background: #fff9f2;
+      border: 1.5px solid #8b1e2d;
+      border-radius: 8px;
+      padding: 8px 12px;
+      page-break-inside: avoid;
+    }
+
+    .quiz-box .quiz-title {
+      font-size: 13px;
+      font-weight: 800;
+      color: #8b1e2d;
+      margin-bottom: 4px;
+    }
+
+    .quiz-box li {
+      font-size: 11.4px;
+      line-height: 1.55;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 11px;
+      page-break-inside: avoid;
+      margin-top: 4px;
+    }
+
+    th {
+      background: #5c0a14;
+      color: #fff;
+      padding: 6px 8px;
+      border: 1px solid #3d060d;
+      font-weight: 700;
+      text-align: right;
+    }
+
+    td {
+      padding: 6px 8px;
+      border: 1px solid #c9b9a6;
+      background: #fff;
+      vertical-align: top;
+      line-height: 1.48;
+    }
+
+    tr:nth-child(even) td {
+      background: #faf6f2;
+    }
+
+    .footer {
+      background: #5c0a14;
+      color: #fff;
+      border-radius: 8px;
+      padding: 6px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      font-weight: 700;
+      margin-top: 8px;
+    }
+
+    .footer .page-num {
+      background: #fff;
+      color: #5c0a14;
+      padding: 1px 12px;
+      border-radius: 12px;
+      font-weight: 800;
+    }
+
+    @media print {
+      body {
+        background: none;
+      }
+      .page {
+        margin: 0;
+        border: 2px solid #5c0a14;
+        border-radius: 0;
+        page-break-after: always;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== صفحة 1: إمام الأشاعرة أبو الحسن الأشعري ==================== -->
+  <div class="page">
+    <div class="header">
+      <h1>التوحيد – الصف الثاني الثانوي الأزهري | الفرق الإسلامية</h1>
+      <span class="badge">القسم الأول: الأشعري</span>
+    </div>
+
+    <div class="content">
+      <div><span class="section-banner">إمام الأشاعرة أبو الحسن الأشعري (مناقشاته وتوبته)</span></div>
+
+      <div class="card">
+        <div class="card-title">مسألة الإخوة الثلاثة مع أستاذه الجبائي</div>
+        <p>
+          سأل <span class="name">أبو الحسن الأشعري</span> شيخه <span class="name">الجبائي</span> عن ثلاثة إخوة (صغير مات، وكبير مؤمن، وكافر): فقال الجبائي إن الصغير لو كبر لكفر فكان الأصلح موته صغيراً، فقال الأشعري: فلو قال الكافر لمَ لم تمتني صغيراً؟ <span class="term">فبُهت الجبائي ولم يجب</span>.
+        </p>
+        <ol style="margin-top: 5px;">
+          <li>بدأ البحث في مسائل الاعتزال ووجد ميلاً إلى آراء الفقهاء والمحدثين.</li>
+          <li>عكف في بيته مدة وقارن بين أدلة الفريقين فاقتنع بمبادئ جماعته.</li>
+        </ol>
+      </div>
+
+      <div class="card">
+        <div class="card-title">إعلان توبته عن مذهب المعتزلة وموقفه منهم</div>
+        <p>
+          أعلن مبادئه في المسجد الجامع بالبصرة يوم جمعة على المنبر، وانخلع من ثوبه كما انخلع مما كان يعتقد، ودفع للناس ما كتبه على طريقة الجماعة:
+        </p>
+        <div class="quote-box">
+          «أنا تائب مقلع <span class="term">مُتَصَدٍّ</span> للرد على المعتزلة، مخرج لفضائحهم... وقد انخلعت من جميع ما كنت أعتقد كما انخلعت من ثوبي هذا».
+        </div>
+        <ul style="margin-top: 6px;">
+          <li><strong>موقفه من المعتزلة:</strong> تعقّب خصومه من المعتزلة وأهل الأهواء في كل مكان، وبثّ أنصاره في الجهات.</li>
+          <li><strong>اللقب:</strong> <span class="term">إمام أهل السنة والجماعة</span> <span class="reason-badge">العلة</span> لأنه أخذ بكل ما جاء به الكتاب والسنة من عقائد.</li>
+          <li><strong>أتباعه ووفاته:</strong> اشتهر أتباعه بـ <span class="term">الأشاعرة</span>؛ وتُوفي سنة <span class="date-badge">324 هـ</span> على الراجح.</li>
+        </ul>
+      </div>
+
+      <div class="quiz-box">
+        <div class="quiz-title">❓ أسئلة وعلل سريعة (أبو الحسن الأشعري)</div>
+        <ul>
+          <li><strong>س: لمَ لُقّب بإمام أهل السنة والجماعة؟</strong> <span class="reason-badge">العلة</span> لأنه أخذ بكل ما جاء به الكتاب والسنة من عقائد.</li>
+          <li><strong>س: متى تُوفي الأشعري؟</strong> ج: سنة 324 هـ على الراجح.</li>
+          <li><strong>س: كيف أعلن رجوعه؟</strong> ج: صعد المنبر في المسجد الجامع بالبصرة يوم جمعة، وأعلن توبته وانخلع من ثوبه وما كان يعتقد.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer">
+      <span>إعداد: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+      <span class="page-num">صفحة 1</span>
+    </div>
+  </div>
+
+  <!-- ==================== صفحة 2: إمام الماتريدية أبو منصور الماتريدي ==================== -->
+  <div class="page">
+    <div class="header">
+      <h1>التوحيد – الصف الثاني الثانوي الأزهري | الفرق الإسلامية</h1>
+      <span class="badge">القسم الثاني: الماتريدي</span>
+    </div>
+
+    <div class="content">
+      <div><span class="section-banner">إمام الماتريدية أبو منصور الماتريدي</span></div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-title">الاسم والنسب والمولد والنشأة العلمية</div>
+          <ul>
+            <li><strong>الاسم والنسب:</strong> <span class="name">محمد بن محمود بن منصور الماتريدي</span>، زعيم الماتريدية.</li>
+            <li><strong>المولد:</strong> قرية <span class="name">ماتريد</span> من أعمال <span class="name">سمرقند</span> في <span class="date-badge">القرن الثالث الهجري</span>.</li>
+            <li><strong>النشأة:</strong> تخرّج في مدرسة <span class="name">أبي منصور العياضي</span>، ويُعدّ في الطبقة الرابعة للأحناف، وله مذهب يسلكه أهل خراسان.</li>
+            <li><strong>ذيوع صيته:</strong> كان الناس في بلاد ما وراء النهر يرجعون إليه في المسائل المشكلة من الأصول والفروع.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-title">الدعوة والمؤلفات والوفاة</div>
+          <ul>
+            <li><strong>المذهب والدعوة:</strong> دعا إلى ما يدعو إليه أهل السنة؛ وقصده نصرة أهل السنة والرد على المعتزلة وأصحاب العقائد الباطلة.</li>
+            <li><strong>وصف أهل عصره:</strong> «إمام الهدى، وقدوة أهل السنة، ورافع أعلامهم، وقالع أضاليل الفتنة والبدعة، وإمام المتكلمين، ومصحح عقائد المسلمين».</li>
+            <li><strong>المؤلفات:</strong> <strong>«كتاب التوحيد»</strong> و<strong>«تأويلات أهل السنة»</strong>، ومؤلفات في الشريعة وأصول الفقه.</li>
+            <li><strong>الوفاة:</strong> قد تُوفي سنة <span class="date-badge">332 هـ</span>.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">موافقة مذهب أهل السنة للصحابة والتابعين والعلماء</div>
+        <ul>
+          <li><span class="name">علي بن أبي طالب رضي الله عنه</span> (ناظر الخوارج والقدرية)، و<span class="name">عبد الله بن عمر رضي الله عنهما</span> (تبرأ من معبد الجهني).</li>
+          <li><span class="name">عمر بن عبد العزيز</span>، <span class="name">جعفر بن محمد الصادق</span>، و<span class="name">أبو حنيفة</span> (ردوا على القدرية والخوارج وغلاة الروافض).</li>
+          <li><span class="name">الحسن البصري</span> (له رسالة في ذم القدرية)، و<span class="name">الشافعي</span> (رد على البراهمة وأهل الأهواء).</li>
+          <li><span class="name">أبو الحسن الأشعري</span>، <span class="name">أبو بكر الباقلاني</span>، <span class="name">أبو إسحاق الإسفراييني</span>، <span class="name">الكسائي</span>، <span class="name">الفراء</span>، و<span class="name">أبو الأسود الدؤلي</span>.</li>
+        </ul>
+      </div>
+
+      <div class="quiz-box">
+        <div class="quiz-title">❓ أسئلة وعلل سريعة (أبو منصور الماتريدي)</div>
+        <ul>
+          <li><strong>س: أين وُلد الماتريدي ومتى تُوفي؟</strong> ج: وُلد بماتريد (سمرقند) في القرن 3 هـ، وقد تُوفي سنة 332 هـ.</li>
+          <li><strong>س: ما أبرز مؤلفاته؟</strong> ج: «كتاب التوحيد» و«تأويلات أهل السنة».</li>
+          <li><strong>س: ما مقصد دعوته؟</strong> ج: نصرة أهل السنة والرد على المعتزلة وأصحاب العقائد الباطلة.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer">
+      <span>إعداد: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+      <span class="page-num">صفحة 2</span>
+    </div>
+  </div>
+
+  <!-- ==================== صفحة 3: فرقة الخوارج + جدول المقارنة ==================== -->
+  <div class="page">
+    <div class="header">
+      <h1>التوحيد – الصف الثاني الثانوي الأزهري | الفرق الإسلامية</h1>
+      <span class="badge">القسم الثالث: الخوارج</span>
+    </div>
+
+    <div class="content">
+      <div><span class="section-banner">فرقة الخوارج وطوائفهم</span></div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-title">التعريف والنشأة والتسمية</div>
+          <ul>
+            <li><strong>التعريف:</strong> أشد الفرق الإسلامية دفاعاً عن اعتقادهم؛ دفعهم التعصب إلى الاستهداف للمخاطر وقسوة القلب.</li>
+            <li><strong>النشأة:</strong> بسبب <span class="term">التحكيم</span> في صفين بين <span class="name">علي</span> (اختار <span class="name">أبا موسى الأشعري</span>) و<span class="name">معاوية</span> (اختار <span class="name">عمرو بن العاص</span>)؛ فخرج فريق إلى <span class="name">حروراء</span> وقالوا «لا حكم إلا لله» (وسموا بالحرورية).</li>
+            <li><strong>الخوارج:</strong> <span class="reason-badge">العلة</span> لخروجهم على الإمام علي وصحبه.</li>
+            <li><strong>الشراة:</strong> <span class="reason-badge">العلة</span> أخذاً من ﴿وَمِنَ النَّاسِ مَن يَشْرِي نَفْسَهُ ابْتِغَاءَ مَرْضَاتِ اللَّهِ﴾ [البقرة: 207].</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-title">المبادئ والزعماء والطوائف والنهاية</div>
+          <ul>
+            <li><strong>المبادئ:</strong> صحة خلافة أبي بكر وعمر وعثمان (في أول ولايته) وعلي حتى التحكيم ثم تكفيره مع الحكمين؛ الخلافة باختيار حر ولو لعبد حبشي؛ العمل جزء من الإيمان وكل معصية كفر؛ وجوب الخروج على الجائر لا التقية.</li>
+            <li><strong>الزعماء:</strong> عبد الله بن وهب الراسبي، حرقوص بن زهير البجلي، عبد الله بن الكواء، نافع بن الأزرق، نجدة بن عامر.</li>
+            <li><strong>غلاتهم:</strong> <span class="term">اليزيدية</span> و<span class="term">الميمونية</span>.</li>
+            <li><strong>أعدلهم ونهايتهم:</strong> <span class="term">الإباضية</span> (لها بقاء لليوم)؛ والباقي حاربهم الأمويون والعباسيون إلى <span class="date-badge">منتصف القرن 3 هـ</span>.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div><span class="section-banner">جدول مقارنة مختصر بين الفرق الرئيسية</span></div>
+      <div class="card" style="padding: 8px;">
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 18%;">الفرقة / الإمام</th>
+              <th style="width: 24%;">النشأة / الزمان والمكان</th>
+              <th style="width: 24%;">الأساس / أبرز الزعماء</th>
+              <th style="width: 34%;">أبرز مبدأ أو موقف</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>الخوارج</strong></td>
+              <td>بعد التحكيم في صفين (حروراء)</td>
+              <td>عبد الله بن وهب الراسبي، نافع بن الأزرق</td>
+              <td>«لا حكم إلا لله»، تكفير من أخطأ في التحكيم، الإباضية أعدلهم.</td>
+            </tr>
+            <tr>
+              <td><strong>الأشاعرة</strong></td>
+              <td>البصرة / أواخر القرن 3 وأوائل 4 هـ</td>
+              <td>أبو الحسن الأشعري (260–324 هـ)</td>
+              <td>إعلان التوبة من الاعتزال، الأخذ بالكتاب والسنة، نصرة أهل السنة.</td>
+            </tr>
+            <tr>
+              <td><strong>الماتريدية</strong></td>
+              <td>ماتريد (سمرقند) / القرن 3 هـ</td>
+              <td>أبو منصور الماتريدي (~332 هـ)</td>
+              <td>نصرة أهل السنة والرد على المعتزلة؛ من كتبه: التوحيد وتأويلات أهل السنة.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="quiz-box">
+        <div class="quiz-title">❓ أسئلة وعلل سريعة (الخوارج)</div>
+        <ul>
+          <li><strong>س: لمَ سُمّوا بالخوارج وبالشراة؟</strong> ج: الخوارج لخروجهم على علي، والشراة لآية البقرة: 207.</li>
+          <li><strong>س: ما أعدل طوائف الخوارج؟</strong> ج: الإباضية ولها بقاء إلى اليوم.</li>
+          <li><strong>س: متى انتهى باقي الخوارج؟</strong> ج: حاربهم الأمويون والعباسيون إلى منتصف القرن 3 هـ.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer">
+      <span>إعداد: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+      <span class="page-num">صفحة 3</span>
+    </div>
+  </div>
+
+</body>
+</html>
